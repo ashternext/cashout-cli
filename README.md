@@ -1,3 +1,5 @@
+<img src="icon.png" alt="Cashout icon" width="96" height="96">
+
 # cashout
 
 Releases of the `cashout` command line for [Cashout](https://cashout.ashternext.com).
